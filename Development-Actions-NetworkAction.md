@@ -1,0 +1,2 @@
+The AbstractNetworkAction class capsules methods often used for network activities. So this class is a good startpoint for new network actions.
+See code for implementation details and available methods.
