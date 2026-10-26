@@ -17,13 +17,13 @@ SmartDataJobs aims to automate jobs in the SmartEnviroSystem like importing, dat
        - [ReadDataAction](Functions/Actions/ReadDataAction)
        - [WriteDataAction](Functions/Actions/WriteDataAction)
   - Behaviour
-    - [Startup](Behaviour/Startup)
-    - [Shutdown](Behaviour/Shutdown)
+    - [Startup](Behaviour-Startup)
+    - [Shutdown](Behaviour-Shutdown)
 
 ## Administration
 
-- [Installation](Administration/Installation)
-- [Configuration](Administration/Configuration)
+- [Installation](Administration-Installation)
+- [Configuration](Administration-Configuration)
 
 ## Development
 
